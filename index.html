@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Website</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Welcome to My Website</h1>
+            <p class="subtitle">A modern, responsive website built for Google Sites</p>
+        </header>
+
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+
+        <main>
+            <div class="content-grid">
+                <article class="card fade-in">
+                    <h2>About</h2>
+                    <p>This is a simple, modern website that can be easily hosted on Google Sites. It features a clean design with responsive layout and smooth animations.</p>
+                    <a href="about.html" class="btn">Learn More</a>
+                </article>
+
+                <article class="card fade-in">
+                    <h2>Services</h2>
+                    <p>We offer professional web design and development services tailored to your needs. Our focus is on creating beautiful, functional websites.</p>
+                    <a href="about.html#services" class="btn">View Services</a>
+                </article>
+
+                <article class="card fade-in">
+                    <h2>Contact</h2>
+                    <p>Get in touch with us to discuss your project. We're always excited to work on new and interesting web development challenges.</p>
+                    <a href="contact.html" class="btn">Contact Us</a>
+                </article>
+            </div>
+        </main>
+
+        <footer>
+            <div class="footer-content">
+                <p>&copy; 2026 My Website. Built with HTML, CSS, and JavaScript.</p>
+            </div>
+        </footer>
+    </div>
+
+    <script>
+        // Add fade-in animation on scroll
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, observerOptions);
+
+        // Observe all fade-in elements
+        document.querySelectorAll('.fade-in').forEach(element => {
+            observer.observe(element);
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About - My Website</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>About Us</h1>
+            <p class="subtitle">Learn more about our mission and team</p>
+        </header>
+
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+
+        <main>
+            <section class="fade-in">
+                <h2>Our Mission</h2>
+                <p>We believe in creating beautiful, functional websites that help businesses and individuals establish their online presence. Our mission is to make web development accessible and affordable for everyone.</p>
+            </section>
+
+            <div class="content-grid">
+                <article class="card fade-in">
+                    <h2>Our Values</h2>
+                    <p><strong>Innovation:</strong> We stay current with the latest web technologies and design trends to deliver cutting-edge solutions.</p>
+                    <p><strong>Quality:</strong> Every project is crafted with attention to detail and a commitment to excellence.</p>
+                    <p><strong>Customer Focus:</strong> Your success is our success. We work closely with clients to understand their needs.</p>
+                </article>
+
+                <article class="card fade-in">
+                    <h2>Our Expertise</h2>
+                    <p><strong>Web Design:</strong> Modern, responsive designs that look great on all devices.</p>
+                    <p><strong>Development:</strong> Clean, efficient code using the latest technologies.</p>
+                    <p><strong>SEO:</strong> Websites built with search engine optimization in mind.</p>
+                </article>
+
+                <article class="card fade-in">
+                    <h2>Our Process</h2>
+                    <p><strong>1. Discovery:</strong> We learn about your goals and requirements.</p>
+                    <p><strong>2. Design:</strong> We create mockups and refine based on your feedback.</p>
+                    <p><strong>3. Development:</strong> We build your website with clean, maintainable code.</p>
+                    <p><strong>4. Launch:</strong> We deploy your website and ensure everything works perfectly.</p>
+                </article>
+            </div>
+
+            <section class="fade-in">
+                <h2>Why Choose Us?</h2>
+                <p>With years of experience in web development, we understand what it takes to create a successful online presence. We combine technical expertise with creative design to deliver websites that not only look great but also achieve your business goals.</p>
+                <p style="margin-top: 20px;"><a href="contact.html" class="btn">Get in Touch</a></p>
+            </section>
+        </main>
+
+        <footer>
+            <div class="footer-content">
+                <p>&copy; 2026 My Website. Built with HTML, CSS, and JavaScript.</p>
+            </div>
+        </footer>
+    </div>
+
+    <script>
+        // Add fade-in animation on scroll
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, observerOptions);
+
+        // Observe all fade-in elements
+        document.querySelectorAll('.fade-in').forEach(element => {
+            observer.observe(element);
+        });
+    </script>
+</body>
+</html>
